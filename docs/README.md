@@ -37,13 +37,6 @@ K-Kitchen---Modern-Restaurant-Website
 
 ---
 
-📸 Screenshots  
-✨ Homepage Preview  
-![Homepage Screenshot](docs/inside%20the%20restaurant.webp)  
-
-✨ Food Menu  
-![Menu Screenshot](docs/chicken%20biriyani.webp)  
-
 ---
 
 👨‍💻 Author  
