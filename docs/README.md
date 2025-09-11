@@ -37,7 +37,5 @@ K-Kitchen---Modern-Restaurant-Website
 
 ---
 
----
-
 👨‍💻 Author  
 Developed with ❤️ by Karthikeyan
