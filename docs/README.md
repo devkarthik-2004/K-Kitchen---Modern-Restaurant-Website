@@ -1,54 +1,50 @@
-```markdown
-# 🍴 Kaham Kitchen (K²) – Modern Restaurant Website
+🍴 Kaham Kitchen (K²) – Modern Restaurant Website
 
-A modern restaurant website showcasing authentic Indian cuisine with warm ambiance and elegant design.  
-This project is built using **HTML, CSS (Bootstrap), and JavaScript** to provide a smooth and responsive user experience.  
+Welcome to Kaham Kitchen (K²) – a modern restaurant website showcasing authentic Indian cuisine with an elegant design and smooth user experience.  
+
+🌐 Live Demo: [Kaham Kitchen Website](https://devkarthik-2004.github.io/K-Kitchen---Modern-Restaurant-Website/)  
 
 ---
 
-## 🌟 Features
-- 🍛 Interactive food menu with popular Indian dishes  
-- 📷 Image gallery of food and restaurant interior  
+🌟 Features  
+- 🍛 Interactive food menu with images  
+- 📷 Food & interior image gallery  
 - 📅 Online table booking form  
 - 📞 Contact form with WhatsApp integration  
-- 📱 Fully responsive design (mobile & desktop)  
+- 📱 Fully responsive design (desktop & mobile)  
 
 ---
 
-## 📂 Project Structure
-```
-
-📦 K-Kitchen
-┣ 📜 index.html         # Homepage
-┣ 📜 booking.html       # Table booking page
-┣ 📂 images             # Food & restaurant images
-┣ 📂 docs               # Extra project files
-┗ 📜 README.md          # Project documentation
-
-````
+📂 Project Structure  
+K-Kitchen---Modern-Restaurant-Website  
+ ┣ index.html          (Homepage)  
+ ┣ booking.html        (Table booking page)  
+ ┣ docs/               (Images & project files)  
+ ┣ style.css           (Styling)  
+ ┣ script.js           (JavaScript)  
+ ┗ README.md           (Documentation)  
 
 ---
 
-## 🚀 How to Use
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/devkarthik-2004/K-Kitchen---Modern-Restaurant-Website.git
-````
+🚀 Getting Started  
+1. Clone this repository:  
+   git clone https://github.com/devkarthik-2004/K-Kitchen---Modern-Restaurant-Website.git  
 
-2. Open `index.html` in your browser.
-3. Explore the menu, gallery, and booking features.
+2. Open the folder and run:  
+   index.html  
 
----
-
-## 👨‍💻 Author
-
-Developed with ❤️ by **Karthikeyan**
+3. Explore the website features!  
 
 ---
 
-## ✨ Live Demo
+📸 Screenshots  
+✨ Homepage Preview  
+![Homepage Screenshot](docs/inside%20the%20restaurant.webp)  
 
-🔗 [Visit Website](https://devkarthik-2004.github.io/K-Kitchen---Modern-Restaurant-Website/)
+✨ Food Menu  
+![Menu Screenshot](docs/chicken%20biriyani.webp)  
 
-```
+---
 
+👨‍💻 Author  
+Developed with ❤️ by Karthikeyan
