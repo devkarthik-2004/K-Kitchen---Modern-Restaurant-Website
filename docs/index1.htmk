@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Your Table | Kaham Restaurant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container py-5">
+    <h2 class="text-center mb-4">Book Your Table</h2>
+    <form onsubmit="return submitBookingForm()">
+      <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="name" required>
+      </div>
+      <div class="mb-3">
+        <label for="date" class="form-label">Date</label>
+        <input type="date" class="form-control" id="date" required>
+      </div>
+      <div class="mb-3">
+        <label for="people" class="form-label">Number of People</label>
+        <input type="number" class="form-control" id="people" required>
+      </div>
+      <div class="mb-3">
+        <label for="time" class="form-label">Time</label>
+        <input type="time" class="form-control" id="time" required>
+      </div>
+      <button type="submit" class="btn btn-warning">Confirm Booking</button>
+    </form>
+  </div>
+
+  <script>
+    function submitBookingForm() {
+      const name = document.getElementById("name").value;
+      const date = document.getElementById("date").value;
+      const people = document.getElementById("people").value;
+      const time = document.getElementById("time").value;
+
+      if (!name || !date || !people || !time) {
+        alert("Please fill all the fields.");
+        return false;
+      }
+
+      const message = `Hello, I would like to book a table at Kaham Restaurant.\n\nName: ${name}\nDate: ${date}\nTime: ${time}\nGuests: ${people}`;
+      const encodedMessage = encodeURIComponent(message);
+
+      // Replace with your number (Indian format without +)
+      const whatsappNumber = "918015626868"; 
+      const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+      window.location.href = whatsappURL;
+      return false; // Prevent default form submission
+    }
+  </script>
+</body>
+</html>
